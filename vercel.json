@@ -1,7 +1,7 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "destination": "https://agenda.medispring.be/ms-ego-celine-39983609-6987-4596-9bb1-8dc584e03e83",
       "permanent": true
     }
